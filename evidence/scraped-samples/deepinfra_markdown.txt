@@ -1,0 +1,759 @@
+We use essential cookies to make our site work. With your consent, we may also use non-essential cookies to improve user experience and analyze website traffic…
+
+AcceptReject
+
+DeepInfra raises $107M Series B to scale the inference cloud — [read the announcement](https://deepinfra.com/series-b)
+
+[Models](https://deepinfra.com/models)
+
+[Automatic Speech Recognition](https://deepinfra.com/models/automatic-speech-recognition) [Embeddings](https://deepinfra.com/models/embeddings) [Reranker](https://deepinfra.com/models/reranker) [Text Generation](https://deepinfra.com/models/text-generation) [Text To Image](https://deepinfra.com/models/text-to-image) [Text To Music](https://deepinfra.com/models/text-to-music) [Text To Speech](https://deepinfra.com/models/text-to-speech) [Text To Video](https://deepinfra.com/models/text-to-video) [World Model](https://deepinfra.com/models/world-model) [Zero Shot Image Classification](https://deepinfra.com/models/zero-shot-image-classification)
+
+[Docs](https://docs.deepinfra.com/)
+
+[Pricing](https://deepinfra.com/pricing)
+
+[GPUs](https://deepinfra.com/gpu-instances)
+
+[Chat](https://deepinfra.com/chat)
+
+[DeepStart](https://deepinfra.com/deepstart)
+
+[DeepCluster](https://deepinfra.com/deepcluster)
+
+[Blog](https://deepinfra.com/blog)
+
+Feedback
+
+[Contact Sales](https://deepinfra.com/contact-sales)
+
+[Log In](https://deepinfra.com/login?from=%2Fdash)
+
+LOW-COST
+
+FAST
+
+SIMPLE
+
+RELIABLE
+
+## AI Inference
+
+Accelerate your AI with developer-friendly APIs designed for performance and cost-efficiency.
+
+[Let's Go](https://deepinfra.com/dash) [Book a consultation](https://deepinfra.com/contact-sales)
+
+[![XiaomiMiMo logo](https://deepinfra.com/_next/static/media/xiaomimimo.48fc2a63.jpg)\\
+\\
+XiaomiMiMotext-generation61% off\\
+\\
+MiMo-V2.5-Pro\\
+\\
+$0.39/M in • $1.17/M out](https://deepinfra.com/XiaomiMiMo/MiMo-V2.5-Pro)
+
+[![Qwen logo](https://deepinfra.com/_next/static/media/qwen.d6d74288.svg)\\
+\\
+Qwentext-generation\\
+\\
+Qwen3.6-35B-A3B\\
+\\
+$0.10/M in • $0.95/M out](https://deepinfra.com/Qwen/Qwen3.6-35B-A3B)
+
+[![zai-org logo](https://deepinfra.com/_next/static/media/zai-org.a74f3c2b.jpg)\\
+\\
+zai-orgtext-generation\\
+\\
+GLM-5.1\\
+\\
+$1.05/M in • $3.50/M out](https://deepinfra.com/zai-org/GLM-5.1)
+
+[![Qwen logo](https://deepinfra.com/_next/static/media/qwen.d6d74288.svg)\\
+\\
+Qwentext-generation\\
+\\
+Qwen3.5-397B-A17B\\
+\\
+$0.45/M in • $3.00/M out](https://deepinfra.com/Qwen/Qwen3.5-397B-A17B)
+
+[![zai-org logo](https://deepinfra.com/_next/static/media/zai-org.a74f3c2b.jpg)\\
+\\
+zai-orgtext-generation50% off\\
+\\
+GLM-5.3-Flash\\
+\\
+$0.075/M in • $0.25/M out](https://deepinfra.com/zai-org/GLM-5.3-Flash)
+
+[![moonshotai logo](https://deepinfra.com/_next/static/media/moonshotai.52a1c444.svg)\\
+\\
+moonshotaitext-generation\\
+\\
+Kimi-K3\\
+\\
+$2.85/M in • $14.25/M out](https://deepinfra.com/moonshotai/Kimi-K3)
+
+[![Qwen logo](https://deepinfra.com/_next/static/media/qwen.d6d74288.svg)\\
+\\
+Qwentext-generation\\
+\\
+Qwen3.8-2.4T-A95B\\
+\\
+$2.00/M in • $6.00/M out](https://deepinfra.com/Qwen/Qwen3.8-2.4T-A95B)
+
+[![nvidia logo](https://deepinfra.com/_next/static/media/nvidia.2165073d.svg)\\
+\\
+nvidiagpu-rental\\
+\\
+On-Demand DGX B300 GPUs\\
+\\
+$4.89 / instance-hour](https://deepinfra.com/gpu-instances)
+
+[![deepseek-ai logo](https://deepinfra.com/_next/static/media/deepseek.b1ec6c4e.svg)\\
+\\
+deepseek-aitext-generation\\
+\\
+DeepSeek-V4-Pro-0813\\
+\\
+$1.30/M in • $2.60/M out](https://deepinfra.com/deepseek-ai/DeepSeek-V4-Pro-0813)
+
+[![deepseek-ai logo](https://deepinfra.com/_next/static/media/deepseek.b1ec6c4e.svg)\\
+\\
+deepseek-aitext-generation\\
+\\
+DeepSeek-V4-Flash-0731\\
+\\
+$0.08/M in • $0.18/M out](https://deepinfra.com/deepseek-ai/DeepSeek-V4-Flash-0731)
+
+[![zai-org logo](https://deepinfra.com/_next/static/media/zai-org.a74f3c2b.jpg)\\
+\\
+zai-orgtext-generation35% off\\
+\\
+GLM-5.2\\
+\\
+$0.488/M in • $1.56/M out](https://deepinfra.com/zai-org/GLM-5.2)
+
+[![moonshotai logo](https://deepinfra.com/_next/static/media/moonshotai.52a1c444.svg)\\
+\\
+moonshotaitext-generation\\
+\\
+Kimi-K2.7-Code\\
+\\
+$0.68/M in • $3.40/M out](https://deepinfra.com/moonshotai/Kimi-K2.7-Code)
+
+[![nvidia logo](https://deepinfra.com/_next/static/media/nvidia.2165073d.svg)\\
+\\
+nvidiatext-generation\\
+\\
+NVIDIA-Nemotron-3-Ultra-550B-A55B\\
+\\
+$0.50/M in • $2.20/M out](https://deepinfra.com/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B)
+
+[![deepseek-ai logo](https://deepinfra.com/_next/static/media/deepseek.b1ec6c4e.svg)\\
+\\
+deepseek-aitext-generation\\
+\\
+DeepSeek-V4-Flash\\
+\\
+$0.09/M in • $0.18/M out](https://deepinfra.com/deepseek-ai/DeepSeek-V4-Flash)
+
+[![deepseek-ai logo](https://deepinfra.com/_next/static/media/deepseek.b1ec6c4e.svg)\\
+\\
+deepseek-aitext-generation\\
+\\
+DeepSeek-V4-Pro\\
+\\
+$1.30/M in • $2.60/M out](https://deepinfra.com/deepseek-ai/DeepSeek-V4-Pro)
+
+[![moonshotai logo](https://deepinfra.com/_next/static/media/moonshotai.52a1c444.svg)\\
+\\
+moonshotaitext-generation\\
+\\
+Kimi-K2.6\\
+\\
+$0.75/M in • $3.50/M out](https://deepinfra.com/moonshotai/Kimi-K2.6)
+
+[![XiaomiMiMo logo](https://deepinfra.com/_next/static/media/xiaomimimo.48fc2a63.jpg)\\
+\\
+XiaomiMiMotext-generation61% off\\
+\\
+MiMo-V2.5-Pro\\
+\\
+$0.39/M in • $1.17/M out](https://deepinfra.com/XiaomiMiMo/MiMo-V2.5-Pro)
+
+[![Qwen logo](https://deepinfra.com/_next/static/media/qwen.d6d74288.svg)\\
+\\
+Qwentext-generation\\
+\\
+Qwen3.6-35B-A3B\\
+\\
+$0.10/M in • $0.95/M out](https://deepinfra.com/Qwen/Qwen3.6-35B-A3B)
+
+[![zai-org logo](https://deepinfra.com/_next/static/media/zai-org.a74f3c2b.jpg)\\
+\\
+zai-orgtext-generation\\
+\\
+GLM-5.1\\
+\\
+$1.05/M in • $3.50/M out](https://deepinfra.com/zai-org/GLM-5.1)
+
+[![Qwen logo](https://deepinfra.com/_next/static/media/qwen.d6d74288.svg)\\
+\\
+Qwentext-generation\\
+\\
+Qwen3.5-397B-A17B\\
+\\
+$0.45/M in • $3.00/M out](https://deepinfra.com/Qwen/Qwen3.5-397B-A17B)
+
+[![zai-org logo](https://deepinfra.com/_next/static/media/zai-org.a74f3c2b.jpg)\\
+\\
+zai-orgtext-generation50% off\\
+\\
+GLM-5.3-Flash\\
+\\
+$0.075/M in • $0.25/M out](https://deepinfra.com/zai-org/GLM-5.3-Flash)
+
+[![moonshotai logo](https://deepinfra.com/_next/static/media/moonshotai.52a1c444.svg)\\
+\\
+moonshotaitext-generation\\
+\\
+Kimi-K3\\
+\\
+$2.85/M in • $14.25/M out](https://deepinfra.com/moonshotai/Kimi-K3)
+
+[![Qwen logo](https://deepinfra.com/_next/static/media/qwen.d6d74288.svg)\\
+\\
+Qwentext-generation\\
+\\
+Qwen3.8-2.4T-A95B\\
+\\
+$2.00/M in • $6.00/M out](https://deepinfra.com/Qwen/Qwen3.8-2.4T-A95B)
+
+[![nvidia logo](https://deepinfra.com/_next/static/media/nvidia.2165073d.svg)\\
+\\
+nvidiagpu-rental\\
+\\
+On-Demand DGX B300 GPUs\\
+\\
+$4.89 / instance-hour](https://deepinfra.com/gpu-instances)
+
+[![deepseek-ai logo](https://deepinfra.com/_next/static/media/deepseek.b1ec6c4e.svg)\\
+\\
+deepseek-aitext-generation\\
+\\
+DeepSeek-V4-Pro-0813\\
+\\
+$1.30/M in • $2.60/M out](https://deepinfra.com/deepseek-ai/DeepSeek-V4-Pro-0813)
+
+[![deepseek-ai logo](https://deepinfra.com/_next/static/media/deepseek.b1ec6c4e.svg)\\
+\\
+deepseek-aitext-generation\\
+\\
+DeepSeek-V4-Flash-0731\\
+\\
+$0.08/M in • $0.18/M out](https://deepinfra.com/deepseek-ai/DeepSeek-V4-Flash-0731)
+
+[![zai-org logo](https://deepinfra.com/_next/static/media/zai-org.a74f3c2b.jpg)\\
+\\
+zai-orgtext-generation35% off\\
+\\
+GLM-5.2\\
+\\
+$0.488/M in • $1.56/M out](https://deepinfra.com/zai-org/GLM-5.2)
+
+[![moonshotai logo](https://deepinfra.com/_next/static/media/moonshotai.52a1c444.svg)\\
+\\
+moonshotaitext-generation\\
+\\
+Kimi-K2.7-Code\\
+\\
+$0.68/M in • $3.40/M out](https://deepinfra.com/moonshotai/Kimi-K2.7-Code)
+
+[![nvidia logo](https://deepinfra.com/_next/static/media/nvidia.2165073d.svg)\\
+\\
+nvidiatext-generation\\
+\\
+NVIDIA-Nemotron-3-Ultra-550B-A55B\\
+\\
+$0.50/M in • $2.20/M out](https://deepinfra.com/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B)
+
+[![deepseek-ai logo](https://deepinfra.com/_next/static/media/deepseek.b1ec6c4e.svg)\\
+\\
+deepseek-aitext-generation\\
+\\
+DeepSeek-V4-Flash\\
+\\
+$0.09/M in • $0.18/M out](https://deepinfra.com/deepseek-ai/DeepSeek-V4-Flash)
+
+[![deepseek-ai logo](https://deepinfra.com/_next/static/media/deepseek.b1ec6c4e.svg)\\
+\\
+deepseek-aitext-generation\\
+\\
+DeepSeek-V4-Pro\\
+\\
+$1.30/M in • $2.60/M out](https://deepinfra.com/deepseek-ai/DeepSeek-V4-Pro)
+
+[![moonshotai logo](https://deepinfra.com/_next/static/media/moonshotai.52a1c444.svg)\\
+\\
+moonshotaitext-generation\\
+\\
+Kimi-K2.6\\
+\\
+$0.75/M in • $3.50/M out](https://deepinfra.com/moonshotai/Kimi-K2.6)
+
+[Let's Go](https://deepinfra.com/dash) [Book a consultation](https://deepinfra.com/contact-sales)
+
+![Abacus.AI](https://deepinfra.com/_next/static/media/abacus-ai.acac7a56.webp)
+
+![Hugging Face](https://deepinfra.com/_next/static/media/huggingface.ec46bc6a.webp)
+
+![interface.ai](https://deepinfra.com/_next/static/media/interface-ai.991a333c.webp)
+
+![Salesforce](https://deepinfra.com/_next/static/media/salesforce.4f44a18a.webp)
+
+![Requesty](https://deepinfra.com/_next/static/media/requesty.05054ab5.webp)
+
+![Abacus.AI](https://deepinfra.com/_next/static/media/abacus-ai.acac7a56.webp)
+
+![Hugging Face](https://deepinfra.com/_next/static/media/huggingface.ec46bc6a.webp)
+
+![interface.ai](https://deepinfra.com/_next/static/media/interface-ai.991a333c.webp)
+
+![Salesforce](https://deepinfra.com/_next/static/media/salesforce.4f44a18a.webp)
+
+![Requesty](https://deepinfra.com/_next/static/media/requesty.05054ab5.webp)
+
+[Announcement · May the 4th, 2026 **We've raised $107M Series B  to scale the inference cloud** \\
+\\
+Co-led by 500 Global and Georges Harik, with participation from A.Capital Ventures, Crescent Cove, Felicis, NVIDIA, Peak6, Samsung Next, Supermicro, and Upper90.\\
+\\
+Read the announcementMay the 4th be with you.\\
+\\
+$107MSeries B funding\\
+\\
+25xtoken volume since Series A](https://deepinfra.com/series-b)
+
+## Scale to trillions of tokens without breaking the bank
+
+Low pay-as-you-go pricing - no long-term contracts, no hidden fees, no surprises. Startup? Enterprise? We can scale. We are there for you with our simple APIs and hands-on technical support.
+
+## Inference Tailored to You
+
+An inference partner that meets your needs. Whether you're optimizing for cost, latency, throughput or scale - we design the solution around your priorities. DeepInfra provides 100+ models to cover all your needs.
+
+## Zero Retention. Compliant. Secure.
+
+With our zero retention policy your inputs, your outputs, and your user data stay private. DeepInfra is SOC 2 and ISO 27001 certified. We follow the best practices in information security and privacy.
+
+## Our Hardware. Our Data Centers. Your Performance Edge.
+
+DeepInfra runs on our own cutting-edge inference optimised infrastructure, in secure US-based data centers. Better performance and reliability for you.
+
+## Models
+
+## Explore our Featured Models
+
+View Alltext-generationtext-to-speechtext-to-image
+
+[text-generation\\
+\\
+![zai-org logo](https://deepinfra.com/_next/static/media/zai-org.a74f3c2b.jpg)\\
+\\
+zai-org/\\
+\\
+GLM-5.3-Flash\\
+\\
+![Copy](https://deepinfra.com/_next/static/media/copyIcon.4743cb57.svg)\\
+\\
+* * *\\
+\\
+![zai-org/GLM-5.3-Flash cover image](https://shared.deepinfra.com/models/zai-org/GLM-5.3-Flash/cover_image.54d8ec7747c29469b36c20e03a6de743a56f98e70f1eb20e4014d8854b937b29.webp)\\
+\\
+GLM-5.3-Flash is a native multimodal model from Z.ai. It is suited for efficient coding and long-horizon agent tasks. Its hybrid sparse and linear attention architecture maintains accurate long-context behavior while reducing compute overhead.\\
+\\
+fp8\\
+\\
+1024k\\
+\\
+50% off\\
+\\
+$0.015 cached, $0.075 in, $0.25 out / 1M](https://deepinfra.com/zai-org/GLM-5.3-Flash)
+
+[text-generation\\
+\\
+![moonshotai logo](https://deepinfra.com/_next/static/media/moonshotai.52a1c444.svg)\\
+\\
+moonshotai/\\
+\\
+Kimi-K3\\
+\\
+![Copy](https://deepinfra.com/_next/static/media/copyIcon.4743cb57.svg)\\
+\\
+* * *\\
+\\
+![moonshotai/Kimi-K3 cover image](https://shared.deepinfra.com/models/moonshotai/Kimi-K3/cover_image.5ed4992033d26d65ff157d981eb01fef2b864c75dcbf0b0c1e9d88e6f8341c09.webp)\\
+\\
+Kimi K3 is Moonshot AI's 2.8T-parameter open-weight multimodal reasoning model. Built for complex coding, knowledge work, and long-horizon agentic workflows, it excels at navigating large repositories, calling tools, debugging, and iterating on images, logs, tests, and runtime feedback. Its architecture relies on KDA and Attention Residuals for computational efficiency.\\
+\\
+Cache retention\\
+\\
+1024k\\
+\\
+$0.285 cached, $2.85 in, $14.25 out / 1M](https://deepinfra.com/moonshotai/Kimi-K3)
+
+[text-generation\\
+\\
+![Qwen logo](https://deepinfra.com/_next/static/media/qwen.d6d74288.svg)\\
+\\
+Qwen/\\
+\\
+Qwen3.8-2.4T-A95B\\
+\\
+![Copy](https://deepinfra.com/_next/static/media/copyIcon.4743cb57.svg)\\
+\\
+* * *\\
+\\
+![Qwen/Qwen3.8-2.4T-A95B cover image](https://shared.deepinfra.com/models/Qwen/Qwen3.8-2.4T-A95B/cover_image.6f8fef0bf71fe2a6760282b26dc8d4a3e00b954b9708406a0afb1bacde9673cd.webp)\\
+\\
+Qwen3.8 2.4T A95B is an open-weight sparse mixture-of-experts model from Qwen and the open-weight variant of Qwen3.8 Max, with 95 billion active parameters out of 2.4 trillion total. It is suited for coding, research, complex reasoning, and agentic workflows.\\
+\\
+fp4\\
+\\
+256k\\
+\\
+$0.20 cached, $2.00 in, $6.00 out / 1M](https://deepinfra.com/Qwen/Qwen3.8-2.4T-A95B)
+
+[text-generation\\
+\\
+![deepseek-ai logo](https://deepinfra.com/_next/static/media/deepseek.b1ec6c4e.svg)\\
+\\
+deepseek-ai/\\
+\\
+DeepSeek-V4-Pro-0813\\
+\\
+![Copy](https://deepinfra.com/_next/static/media/copyIcon.4743cb57.svg)\\
+\\
+* * *\\
+\\
+![deepseek-ai/DeepSeek-V4-Pro-0813 cover image](https://shared.deepinfra.com/models/deepseek-ai/DeepSeek-V4-Pro-0813/cover_image.853565c3ecb488a4cd215e9374dd1525a9921d137b9b10d050ea81ae89f8dc13.webp)\\
+\\
+DeepSeek-V4-Pro-0813 is the official release of DeepSeek-V4-Pro, superseding the preview version, with greatly enhanced agentic capabilities and performance improvements that are especially pronounced in production environments. It is built on the DeepSeek-V4-Pro (Preview) model structure, with a DSpark speculative decoding module attached.\\
+\\
+Priority\\
+\\
+Flex\\
+\\
+Cache retention\\
+\\
+fp8\\
+\\
+1024k\\
+\\
+$0.10 cached, $1.30 in, $2.60 out / 1M](https://deepinfra.com/deepseek-ai/DeepSeek-V4-Pro-0813)
+
+[text-generation\\
+\\
+![deepseek-ai logo](https://deepinfra.com/_next/static/media/deepseek.b1ec6c4e.svg)\\
+\\
+deepseek-ai/\\
+\\
+DeepSeek-V4-Flash-0731\\
+\\
+![Copy](https://deepinfra.com/_next/static/media/copyIcon.4743cb57.svg)\\
+\\
+* * *\\
+\\
+![deepseek-ai/DeepSeek-V4-Flash-0731 cover image](https://shared.deepinfra.com/models/deepseek-ai/DeepSeek-V4-Flash-0731/cover_image.d633528d08fbb359c92302bee5f951f9d91acf0adda80e3aa4f19b74b370d93c.webp)\\
+\\
+DeepSeek-V4-Flash-0731 is the official release of DeepSeek-V4-Flash, superseding the preview version, with substantially enhanced agentic capabilities. DeepSeek-V4-Flash-0731 outperforms DeepSeek-V4-Pro (Preview) on benchmarks listed below despite its far smaller activated parameter count, and is broadly competitive with the strongest proprietary models available.\\
+\\
+Priority\\
+\\
+Flex\\
+\\
+fp8\\
+\\
+1024k\\
+\\
+$0.016 cached, $0.08 in, $0.18 out / 1M](https://deepinfra.com/deepseek-ai/DeepSeek-V4-Flash-0731)
+
+[text-generation\\
+\\
+![zai-org logo](https://deepinfra.com/_next/static/media/zai-org.a74f3c2b.jpg)\\
+\\
+zai-org/\\
+\\
+GLM-5.2\\
+\\
+![Copy](https://deepinfra.com/_next/static/media/copyIcon.4743cb57.svg)\\
+\\
+* * *\\
+\\
+![zai-org/GLM-5.2 cover image](https://shared.deepinfra.com/models/zai-org/GLM-5.2/cover_image.0ef2f8af7ca19a7dcb7e8fe4b2d7d7443314654d3d3a496917eea59b07e4f8a1.webp)\\
+\\
+GLM-5.2 is Z-AI's latest flagship model for long-horizon tasks. It marks a substantial leap in long-horizon task capability over its predecessor GLM-5.1 and, for the first time, delivers that capability on a \*\*solid 1M-token context\*\*.\\
+\\
+Priority\\
+\\
+Flex\\
+\\
+Cache retention\\
+\\
+fp4\\
+\\
+1024k\\
+\\
+35% off\\
+\\
+$0.091 cached, $0.488 in, $1.56 out / 1M](https://deepinfra.com/zai-org/GLM-5.2)
+
+[text-generation\\
+\\
+![moonshotai logo](https://deepinfra.com/_next/static/media/moonshotai.52a1c444.svg)\\
+\\
+moonshotai/\\
+\\
+Kimi-K2.7-Code\\
+\\
+![Copy](https://deepinfra.com/_next/static/media/copyIcon.4743cb57.svg)\\
+\\
+* * *\\
+\\
+![moonshotai/Kimi-K2.7-Code cover image](https://shared.deepinfra.com/models/moonshotai/Kimi-K2.7-Code/cover_image.af1b9be23582945940e6c5c2d202754d1c4f187fd5d72ac06c0138fe52f95288.webp)\\
+\\
+Kimi K2.7 Code is a coding-focused agentic model built upon Kimi K2.6. With substantial improvements on real-world long-horizon coding tasks, it strengthens end-to-end task completion across complex software engineering workflows while improving token efficiency, reducing thinking-token usage by approximately 30% compared with Kimi K2.6.\\
+\\
+Priority\\
+\\
+Flex\\
+\\
+Cache retention\\
+\\
+fp4\\
+\\
+256k\\
+\\
+$0.136 cached, $0.68 in, $3.40 out / 1M](https://deepinfra.com/moonshotai/Kimi-K2.7-Code)
+
+[text-generation\\
+\\
+![nvidia logo](https://deepinfra.com/_next/static/media/nvidia.2165073d.svg)\\
+\\
+nvidia/\\
+\\
+NVIDIA-Nemotron-3-Ultra-550B-A55B\\
+\\
+![Copy](https://deepinfra.com/_next/static/media/copyIcon.4743cb57.svg)\\
+\\
+* * *\\
+\\
+![nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B cover image](https://shared.deepinfra.com/models/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B/cover_image.1d5dd34784ef0e685621b29619e36e0043ed9532a4740293fb9131a482315a5b.webp)\\
+\\
+Nemotron 3 Ultra is built for, frontier reasoning, orchestration, coding agents, deep research, and complex enterprise workflows. It delivers up to 5x faster inference and up to 30% lower cost for agentic workloads while supporting up to 1M token context.\\
+\\
+Priority\\
+\\
+Flex\\
+\\
+Cache retention\\
+\\
+fp4\\
+\\
+256k\\
+\\
+$0.10 cached, $0.50 in, $2.20 out / 1M](https://deepinfra.com/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B)
+
+[text-generation\\
+\\
+![deepseek-ai logo](https://deepinfra.com/_next/static/media/deepseek.b1ec6c4e.svg)\\
+\\
+deepseek-ai/\\
+\\
+DeepSeek-V4-Flash\\
+\\
+![Copy](https://deepinfra.com/_next/static/media/copyIcon.4743cb57.svg)\\
+\\
+* * *\\
+\\
+![deepseek-ai/DeepSeek-V4-Flash cover image](https://shared.deepinfra.com/models/deepseek-ai/DeepSeek-V4-Flash/cover_image.816346e8186ef1652de4efda60bee06c74b3629aba75fd26151fc15bc69185c7.webp)\\
+\\
+DeepSeek V4 Flash is an efficiency-focused MoE model with 284B total parameters (13B active) and a 1M-token context window. It's tuned for fast inference and high-throughput use cases while still holding up on reasoning and coding tasks.\\
+\\
+Priority\\
+\\
+Flex\\
+\\
+Cache retention\\
+\\
+fp8\\
+\\
+1024k\\
+\\
+$0.018 cached, $0.09 in, $0.18 out / 1M](https://deepinfra.com/deepseek-ai/DeepSeek-V4-Flash)
+
+[text-generation\\
+\\
+![deepseek-ai logo](https://deepinfra.com/_next/static/media/deepseek.b1ec6c4e.svg)\\
+\\
+deepseek-ai/\\
+\\
+DeepSeek-V4-Pro\\
+\\
+![Copy](https://deepinfra.com/_next/static/media/copyIcon.4743cb57.svg)\\
+\\
+* * *\\
+\\
+![deepseek-ai/DeepSeek-V4-Pro cover image](https://shared.deepinfra.com/models/deepseek-ai/DeepSeek-V4-Pro/cover_image.2aafc71db68ab31f66b467460c86f49a02ca7efaddfbc7a87a738d0401246143.webp)\\
+\\
+DeepSeek V4 Pro is an MoE model with 1.6T total parameters (49B active) and a 1M-token context window. It's built for advanced reasoning, coding, and long-running agent tasks, and performs well on knowledge, math, and software engineering benchmarks.\\
+\\
+Priority\\
+\\
+Flex\\
+\\
+Cache retention\\
+\\
+fp8\\
+\\
+1024k\\
+\\
+$0.10 cached, $1.30 in, $2.60 out / 1M](https://deepinfra.com/deepseek-ai/DeepSeek-V4-Pro)
+
+[text-generation\\
+\\
+![moonshotai logo](https://deepinfra.com/_next/static/media/moonshotai.52a1c444.svg)\\
+\\
+moonshotai/\\
+\\
+Kimi-K2.6\\
+\\
+![Copy](https://deepinfra.com/_next/static/media/copyIcon.4743cb57.svg)\\
+\\
+* * *\\
+\\
+![moonshotai/Kimi-K2.6 cover image](https://shared.deepinfra.com/models/moonshotai/Kimi-K2.6/cover_image.da131f8e266d5af0f8e28c2dcf6575af66977cd4ba0c72ec9147d34b679b5e85.webp)\\
+\\
+Kimi K2.6 is an open-source, native multimodal agentic model that advances practical capabilities in long-horizon coding, coding-driven design, proactive autonomous execution, and swarm-based task orchestration.\\
+\\
+Priority\\
+\\
+Flex\\
+\\
+fp4\\
+\\
+256k\\
+\\
+$0.15 cached, $0.75 in, $3.50 out / 1M](https://deepinfra.com/moonshotai/Kimi-K2.6)
+
+[text-generation\\
+\\
+![XiaomiMiMo logo](https://deepinfra.com/_next/static/media/xiaomimimo.48fc2a63.jpg)\\
+\\
+XiaomiMiMo/\\
+\\
+MiMo-V2.5-Pro\\
+\\
+![Copy](https://deepinfra.com/_next/static/media/copyIcon.4743cb57.svg)\\
+\\
+* * *\\
+\\
+![XiaomiMiMo/MiMo-V2.5-Pro cover image](https://shared.deepinfra.com/models/XiaomiMiMo/MiMo-V2.5-Pro/cover_image.adf2d08a96ec44187e93130104a33c4fd1d137425d4e71b6b1fa88c68578f244.webp)\\
+\\
+MiMo-V2.5-Pro is an open-source Mixture-of-Experts (MoE) language model with 1.02T total parameters and 42B active parameters. It utilizes the hybrid attention architecture and 3-layers Multi-Token Prediction (MTP) introduced in \[MiMo-V2-Flash\](https://github.com/XiaomiMiMo/MiMo-V2-Flash).\\
+\\
+Priority\\
+\\
+Flex\\
+\\
+fp8\\
+\\
+1024k\\
+\\
+61% off\\
+\\
+$0.078 cached, $0.39 in, $1.17 out / 1M](https://deepinfra.com/XiaomiMiMo/MiMo-V2.5-Pro)
+
+[View full collection (100+)](https://deepinfra.com/models)
+
+## Live AI Inference Metrics
+
+End-to-end insights into speed, scale, stability and spend
+
+0.00M
+
+Tokens per second
+
+0ms
+
+Time to first token
+
+0
+
+Requests per second
+
+0.00
+
+exaFLOPS
+
+DeepCluster
+
+## Your own NVIDIA B300  GPU cluster
+
+Dedicated hardware, procured and operated by DeepInfra. Full ownership, Tier 3 datacenter, 99.982% uptime SLA.
+
+[Learn more](https://deepinfra.com/deepcluster)
+
+NVIDIA B300 · 5-year term
+
+$1.98/GPU-hr
+
+vs$6.50/GPU-hr on public cloud
+
+70%cheaper than cloud
+
+288 GBHBM3e per GPU
+
+256–5,000GPUs available
+
+![Footer Logo](https://deepinfra.com/_next/static/media/footer_logo.b3e9d8d3.svg)
+
+![SOC 2 Certified](https://static.sprinto.com/_next/static/images/framework/soc2.png)![ISO 27001 Certified](https://static.sprinto.com/_next/static/images/framework/iso-27001.png)
+
+Have questions or need a custom solution?
+
+[Contact Sales](https://deepinfra.com/contact-sales)
+
+Company
+
+[Pricing](https://deepinfra.com/pricing)
+
+[Docs](https://docs.deepinfra.com/)
+
+[Compare](https://deepinfra.com/compare)
+
+[DeepStart](https://deepinfra.com/deepstart)
+
+[About](https://deepinfra.com/about)
+
+[Careers](https://deepinfra.com/careers)
+
+[Contact us](https://deepinfra.com/contact-sales)
+
+[Media Center](https://deepinfra.com/media-center)
+
+[Trust Center](https://trust.deepinfra.com/)
+
+[DeepGPT](https://deepgpt.com/)
+
+Latest Models
+
+[zai-org/GLM-5.3](https://deepinfra.com/zai-org/GLM-5.3 "zai-org/GLM-5.3") [zai-org/GLM-5.3-Flash](https://deepinfra.com/zai-org/GLM-5.3-Flash "zai-org/GLM-5.3-Flash") [ibm-granite/granite-4.2-30b](https://deepinfra.com/ibm-granite/granite-4.2-30b "ibm-granite/granite-4.2-30b") [ibm-granite/granite-4.2-8b](https://deepinfra.com/ibm-granite/granite-4.2-8b "ibm-granite/granite-4.2-8b") [ibm-granite/granite-4.2-3b](https://deepinfra.com/ibm-granite/granite-4.2-3b "ibm-granite/granite-4.2-3b")
+
+Featured Models
+
+[google/gemma-4-31B-it](https://deepinfra.com/nvidia/NVIDIA-Nemotron-3-Super-120B-A12B "nvidia/NVIDIA-Nemotron-3-Super-120B-A12B") [Qwen/Qwen3-Max](https://deepinfra.com/Qwen/Qwen3.8-2.4T-A95B "Qwen/Qwen3.8-2.4T-A95B") [google/gemma-4-26B-A4B-it](https://deepinfra.com/google/gemma-4-31B-it "google/gemma-4-31B-it") [deepseek-ai/DeepSeek-V4-Flash-0731](https://deepinfra.com/deepseek-ai/DeepSeek-V4-Pro-0813 "deepseek-ai/DeepSeek-V4-Pro-0813") [moonshotai/Kimi-K3](https://deepinfra.com/Qwen/Qwen3-Max-Thinking "Qwen/Qwen3-Max-Thinking")
+
+![Built With Love in Palo Alto](https://deepinfra.com/_next/static/media/love.ce60156e.svg)
+
+[visit deepinfra on linkedin](https://linkedin.com/company/deep-infra)[visit deepinfra on X](https://x.com/DeepInfra)[visit deepinfra on github](https://github.com/DeepInfra)[visit deepinfra on discord](https://discord.gg/x88dCvhqYq)
+
+© 2026 DeepInfra. All rights reserved.
+
+[Privacy Policy](https://deepinfra.com/privacy) [Terms of Service](https://deepinfra.com/terms)

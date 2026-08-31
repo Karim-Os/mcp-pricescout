@@ -1,4 +1,10 @@
-# "Demonstrate scraping success" — blocked, not a code gap
+# "Demonstrate scraping success" — RESOLVED, see README.md
+
+**Status: demonstrated.** A Firecrawl key became available after this was written — real
+scraping evidence is now in [README.md](README.md) and [demo-transcript.txt](demo-transcript.txt).
+This file is kept as-is for the record of why it was initially missing.
+
+---
 
 `scrape_websites` needs a real Firecrawl API key (`FIRECRAWL_API_KEY`); none was available
 for this resubmission. This is a missing external credential, not an implementation issue —

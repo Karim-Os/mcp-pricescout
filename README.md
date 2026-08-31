@@ -44,9 +44,10 @@ Anthropic client; leaving it unset uses the standard Anthropic API.
 
 ## Verified live
 
-Real end-to-end run, evidence in [evidence/](evidence/) — full transcript, what it proves,
-and why one item couldn't be shown (no Firecrawl key). Three real bugs surfaced only by
-actually running this, none visible in code review or offline testing:
+Real end-to-end run, evidence in [evidence/](evidence/) — full transcript, real scraped
+content, and what each piece of it proves. All four required items are demonstrated,
+including a real Firecrawl scrape (`Successfully scraped N out of N websites`). Three real
+bugs surfaced only by actually running this, none visible in code review or offline testing:
 
 - **`load_dotenv()` doesn't override an already-set environment variable by default.** This
   machine has an ambient user-level `ANTHROPIC_BASE_URL` pointing at the standard API

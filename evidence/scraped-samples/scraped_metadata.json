@@ -1,0 +1,36 @@
+{
+  "cloudrift": {
+    "provider_name": "cloudrift",
+    "url": "https://cloudrift.ai",
+    "domain": "cloudrift.ai",
+    "scraped_at": "2026-08-31T14:22:48.273180",
+    "formats": [
+      "markdown",
+      "html"
+    ],
+    "success": true,
+    "content_files": {
+      "markdown": "cloudrift_markdown.txt",
+      "html": "cloudrift_html.txt"
+    },
+    "title": "CloudRift \u2014 Sovereign AI Platform for Enterprise Deployments",
+    "description": "Sovereign AI platform for enterprise GPU infrastructure. Run LLM inference on-premise or in your security perimeter with full data sovereignty."
+  },
+  "deepinfra": {
+    "provider_name": "deepinfra",
+    "url": "https://deepinfra.com",
+    "domain": "deepinfra.com",
+    "scraped_at": "2026-08-31T14:22:52.671203",
+    "formats": [
+      "markdown",
+      "html"
+    ],
+    "success": true,
+    "content_files": {
+      "markdown": "deepinfra_markdown.txt",
+      "html": "deepinfra_html.txt"
+    },
+    "title": "Machine Learning Models and Infrastructure | DeepInfra",
+    "description": "DeepInfra offers cost-effective, scalable, easy-to-deploy, and production-ready machine-learning models and infrastructures for deep-learning models."
+  }
+}
