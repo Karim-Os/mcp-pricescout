@@ -4,6 +4,31 @@ Real, live, unassisted run against `starter_client.py` — full raw transcript i
 [demo-transcript.txt](demo-transcript.txt), real scraped content saved in
 [scraped-samples/](scraped-samples/). All four rubric items are demonstrated.
 
+## Line-by-line mapping to the reviewer's 4 requested items
+
+Each maps to a specific line range in [demo-transcript.txt](demo-transcript.txt):
+
+1. **"Screenshot showing the scrape these sites query and output confirming success count"**
+   — lines 98–103: `Calling tool scrape_websites with args {'websites': {'cloudrift':
+   'https://cloudrift.ai', 'deepinfra': 'https://deepinfra.com'}}` (one call, two sites),
+   immediately followed by `Successfully scraped 2 out of 2 websites`.
+2. **"Client connected simultaneously to the custom scraper, SQLite, and filesystem MCP
+   servers... natural-language queries delegated... successful scraping, analysis, and
+   storage... follow-up queries answered using stored data rather than re-scraping"** —
+   lines 12–13: `Connected to 3 server(s)` with all three servers' tools listed together.
+   Lines 19–33: one query drives `scrape_websites` → `extract_scraped_info` → `write_query`
+   end to end (`Stored 1 pricing plans`). Lines 171–182 (the `show data` command) is the
+   read-only, no-re-scrape path: a plain `read_query` against data already stored earlier in
+   the same session.
+3. **"Data from DB: show_stored_data executes read_query, prints headers, bullet lines
+   including company/plan/token pricing, then closing separator"** — lines 171–182 exactly:
+   `Recently Stored Data:`, a `====...` header rule, `Pricing Plans:`, five `•`-prefixed rows
+   each showing company, plan, and both token prices, then a closing `====...` rule.
+4. **"Screenshot showing the comparison query and a full natural-language answer"** — line
+   126 is the literal response opening to `"Compare cloudrift ai and deepinfra's costs for
+   deepseek v3"` (piped in verbatim, the assignment's own suggested prompt); the full answer
+   runs lines 126–167.
+
 ## What's demonstrated
 
 - **Demonstrate scraping success** — `scrape_websites` really called Firecrawl three times
