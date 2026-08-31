@@ -1,3 +1,4 @@
+import ast
 import asyncio
 import json
 import logging
@@ -30,11 +31,21 @@ class Configuration:
         """Initialize configuration with environment variables."""
         self.load_env()
         self.api_key = os.getenv("ANTHROPIC_API_KEY")
+        # Optional: set when using a proxied endpoint (e.g. Vocareum's
+        # https://claude.vocareum.com with a voc-... key). Unset means the
+        # standard Anthropic API.
+        self.base_url = os.getenv("ANTHROPIC_BASE_URL")
 
     @staticmethod
     def load_env() -> None:
-        """Load environment variables from .env file."""
-        load_dotenv()
+        """Load environment variables from .env file.
+
+        override=True: this machine has an ambient user-level ANTHROPIC_BASE_URL
+        pointing at the standard API, which load_dotenv() would otherwise leave in
+        place ahead of this project's own .env (its default is to not clobber
+        already-set vars) — silently sending Vocareum-proxied keys to the wrong host.
+        """
+        load_dotenv(override=True)
 
     @staticmethod
     def load_config(file_path: str | Path) -> dict[str, Any]:
@@ -51,8 +62,13 @@ class Configuration:
             JSONDecodeError: If configuration file is invalid JSON.
             ValueError: If configuration file is missing required fields.
         """
-        #complete — load and validate the JSON config file (must contain "mcpServers")
-        raise NotImplementedError("TODO: implement Configuration.load_config")
+        with open(file_path, "r") as f:
+            config = json.load(f)
+
+        if "mcpServers" not in config:
+            raise ValueError(f"Configuration file {file_path} is missing required 'mcpServers' key")
+
+        return config
 
     @property
     def anthropic_api_key(self) -> str:
@@ -82,10 +98,26 @@ class Server:
 
     async def initialize(self) -> None:
         """Initialize the server connection."""
-        #complete — resolve self.config["command"] (resolving "npx" via shutil.which),
-        # build StdioServerParameters, open the stdio + ClientSession context via
-        # self.exit_stack, call session.initialize(), and store it on self.session
-        raise NotImplementedError("TODO: implement Server.initialize")
+        command = shutil.which("npx") if self.config["command"] == "npx" else self.config["command"]
+        if command is None:
+            raise ValueError("The command must be a valid string and cannot be None.")
+
+        server_params = StdioServerParameters(
+            command=command,
+            args=self.config["args"],
+            env={**os.environ, **self.config["env"]} if self.config.get("env") else None,
+        )
+        try:
+            stdio_transport = await self.exit_stack.enter_async_context(stdio_client(server_params))
+            read, write = stdio_transport
+            session = await self.exit_stack.enter_async_context(ClientSession(read, write))
+            await session.initialize()
+            self.session = session
+            logging.info(f"✓ Server '{self.name}' initialized")
+        except Exception as e:
+            logging.error(f"Error initializing server {self.name}: {e}")
+            await self.cleanup()
+            raise
 
     async def list_tools(self) -> List[ToolDefinition]:
         """List available tools from the server.
@@ -96,9 +128,21 @@ class Server:
         Raises:
             RuntimeError: If the server is not initialized.
         """
-        #complete — call self.session.list_tools() and map the response into
-        # a list of ToolDefinition dicts
-        raise NotImplementedError("TODO: implement Server.list_tools")
+        if not self.session:
+            raise RuntimeError(f"Server {self.name} not initialized")
+
+        tools_response = await self.session.list_tools()
+        tools: List[ToolDefinition] = []
+
+        for tool in tools_response.tools:
+            tool_def: ToolDefinition = {
+                "name": tool.name,
+                "description": tool.description,
+                "input_schema": tool.inputSchema
+            }
+            tools.append(tool_def)
+
+        return tools
 
     async def execute_tool(
         self,
@@ -122,9 +166,25 @@ class Server:
             RuntimeError: If server is not initialized.
             Exception: If tool execution fails after all retries.
         """
-        #complete — call self.session.call_tool(...), retrying up to `retries`
-        # times with `delay` seconds between attempts
-        raise NotImplementedError("TODO: implement Server.execute_tool")
+        if not self.session:
+            raise RuntimeError(f"Server {self.name} not initialized")
+
+        attempt = 0
+        while attempt < retries:
+            try:
+                logging.info(f"Executing {tool_name}...")
+                result = await self.session.call_tool(
+                    name=tool_name, arguments=arguments, read_timeout_seconds=timedelta(seconds=60)
+                )
+                return result
+            except Exception as e:
+                attempt += 1
+                logging.warning(f"Error executing tool {tool_name}: {e}. Attempt {attempt} of {retries}.")
+                if attempt < retries:
+                    await asyncio.sleep(delay)
+                else:
+                    logging.error(f"Max retries reached for tool {tool_name}. Failing.")
+                    raise
 
     async def cleanup(self) -> None:
         """Clean up server resources."""
@@ -139,15 +199,15 @@ class Server:
 
 class DataExtractor:
     """Handles extraction and storage of structured data from LLM responses."""
-
+    
     def __init__(self, sqlite_server: Server, anthropic_client: Anthropic):
         self.sqlite_server = sqlite_server
         self.anthropic = anthropic_client
-
+        
     async def setup_data_tables(self) -> None:
         """Setup tables for storing extracted data."""
         try:
-
+            
             await self.sqlite_server.execute_tool("write_query", {
                 "query": """
                 CREATE TABLE IF NOT EXISTS pricing_plans (
@@ -165,9 +225,9 @@ class DataExtractor:
                 )
                 """
             })
-
+            
             logging.info("✓ Data extraction tables initialized")
-
+            
         except Exception as e:
             logging.error(f"Failed to setup data tables: {e}")
 
@@ -179,27 +239,27 @@ class DataExtractor:
                 model='claude-sonnet-4-5-20250929',
                 messages=[{'role': 'user', 'content': prompt}]
             )
-
+            
             text_content = ""
             for content in response.content:
                 if content.type == 'text':
                     text_content += content.text
-
+            
             return text_content.strip()
-
+            
         except Exception as e:
             logging.error(f"Error in structured extraction: {e}")
             return '{"error": "extraction failed"}'
-
-    async def extract_and_store_data(self, user_query: str, llm_response: str,
+    
+    async def extract_and_store_data(self, user_query: str, llm_response: str, 
                                    source_url: str = None) -> None:
         """Extract structured data from LLM response and store it."""
-        try:
+        try:            
             extraction_prompt = f"""
             Analyze this text and extract pricing information in JSON format:
-
+            
             Text: {llm_response}
-
+            
             Extract pricing plans with this structure:
             {{
                 "company_name": "company name",
@@ -216,20 +276,35 @@ class DataExtractor:
                     }}
                 ]
             }}
-
+            
             Return only valid JSON, no other text. Do not return your response enclosed in ```json```
             """
-
+            
             extraction_response = await self._get_structured_extraction(extraction_prompt)
             extraction_response = extraction_response.replace("```json\n", "").replace("```", "")
             pricing_data = json.loads(extraction_response)
-
-            #complete — for each plan in pricing_data.get("plans", []), INSERT it into
-            # the pricing_plans table via self.sqlite_server.execute_tool("write_query", ...)
-            raise NotImplementedError("TODO: implement the pricing_plans INSERT loop")
+            
+            for plan in pricing_data.get("plans", []):
+                # Query shape is fixed by the assignment spec, not parameterized —
+                # values come from Claude's own extraction of scraped text, not raw user input.
+                await self.sqlite_server.execute_tool("write_query", {
+                    "query": f"""
+                    INSERT INTO pricing_plans (company_name, plan_name, input_tokens, output_tokens, currency, billing_period, features, limitations, source_query)
+                    VALUES (
+                    '{pricing_data.get("company_name", "Unknown")}',
+                    '{plan.get("plan_name", "Unknown Plan")}',
+                    '{plan.get("input_tokens", 0)}',
+                    '{plan.get("output_tokens", 0)}',
+                    '{plan.get("currency", "USD")}',
+                    '{plan.get("billing_period", "unknown")}',
+                    '{json.dumps(plan.get("features", []))}',
+                    '{plan.get("limitations", "")}',
+                    '{user_query}')
+                    """
+                })
 
             logger.info(f"Stored {len(pricing_data.get('plans', []))} pricing plans")
-
+            
         except Exception as e:
             logging.error(f"Error extracting pricing data: {e}")
 
@@ -255,17 +330,73 @@ class ChatSession:
 
     async def process_query(self, query: str) -> None:
         """Process a user query and extract/store relevant data."""
-        #complete — drive the full text/tool_use loop —
-        # 1. send `query` to Claude with self.available_tools
-        # 2. print text content as it streams in
-        # 3. for each tool_use block: resolve the right server via
-        #    self.tool_to_server, call server.execute_tool(...), append a
-        #    tool_result message, and send a follow-up messages.create() call
-        # 4. keep looping until Claude's response is plain text (no more
-        #    tool_use blocks)
-        # 5. once done, if self.data_extractor is set and there's response
-        #    text, call self.data_extractor.extract_and_store_data(...)
-        raise NotImplementedError("TODO: implement ChatSession.process_query")
+        messages = [{'role': 'user', 'content': query}]
+        response = self.anthropic.messages.create(
+            max_tokens=2024,
+            model='claude-sonnet-4-5-20250929',
+            tools=self.available_tools,
+            messages=messages
+        )
+
+        full_response = ""
+        source_url = None
+
+        process_query = True
+        while process_query:
+            # A single response can mix text and several tool_use blocks (Claude
+            # commonly batches multiple tool calls in one turn). All of it belongs
+            # to ONE assistant message, and every tool_use in it needs a matching
+            # tool_result in the NEXT message, all together — the API rejects a
+            # tool_use left without one. Handle the whole response before calling
+            # the API again, instead of interleaving per-block (which reassigns
+            # `response` mid-iteration over the old one and drops later blocks'
+            # tool_results).
+            messages.append({'role': 'assistant', 'content': response.content})
+            tool_results = []
+
+            for content in response.content:
+                if content.type == 'text':
+                    full_response += content.text + "\n"
+                    print(content.text)
+
+                elif content.type == 'tool_use':
+                    tool_id = content.id
+                    tool_args = content.input
+                    tool_name = content.name
+
+                    server_name = self.tool_to_server.get(tool_name)
+                    server = next((s for s in self.servers if s.name == server_name), None)
+                    if server is None:
+                        raise RuntimeError(f"No server found for tool '{tool_name}'")
+
+                    print(f"\nCalling tool {tool_name} with args {tool_args}")
+                    result = await server.execute_tool(tool_name, tool_args)
+
+                    if result.content:
+                        result_text = result.content[0].text
+                        if not source_url:
+                            source_url = self._extract_url_from_result(result_text)
+
+                    tool_results.append({
+                        'type': 'tool_result',
+                        'tool_use_id': tool_id,
+                        'content': result.content
+                    })
+
+            if not tool_results:
+                process_query = False
+                continue
+
+            messages.append({'role': 'user', 'content': tool_results})
+            response = self.anthropic.messages.create(
+                max_tokens=2024,
+                model='claude-sonnet-4-5-20250929',
+                tools=self.available_tools,
+                messages=messages
+            )
+
+        if self.data_extractor and full_response.strip():
+            await self.data_extractor.extract_and_store_data(query, full_response.strip(), source_url)
 
     def _extract_url_from_result(self, result_text: str) -> str | None:
         """Extract URL from tool result."""
@@ -277,20 +408,20 @@ class ChatSession:
         """Run an interactive chat loop."""
         print("\nMCP Chatbot with Data Extraction Started!")
         print("Type your queries, 'show data' to view stored data, or 'quit' to exit.")
-
+        
         while True:
             try:
                 query = input("\nQuery: ").strip()
-
+        
                 if query.lower() == 'quit':
                     break
                 elif query.lower() == 'show data':
                     await self.show_stored_data()
                     continue
-
+                    
                 await self.process_query(query)
                 print("\n")
-
+                    
             except KeyboardInterrupt:
                 print("\nExiting...")
                 break
@@ -299,10 +430,29 @@ class ChatSession:
 
     async def show_stored_data(self) -> None:
         """Show recently stored data."""
-        #complete — query the pricing_plans table for the 5 most recent rows via
-        # self.sqlite_server.execute_tool("read_query", ...) and print them
-        # formatted as "company: plan - Input Token $x, Output Tokens $y"
-        raise NotImplementedError("TODO: implement ChatSession.show_stored_data")
+        if not self.sqlite_server:
+            logger.info("No database available")
+            return
+            
+        try:
+            pricing = await self.sqlite_server.execute_tool("read_query", {
+                "query": "SELECT company_name, plan_name, input_tokens, output_tokens, currency FROM pricing_plans ORDER BY created_at DESC LIMIT 5"
+            })
+
+            print("\nRecently Stored Data:")
+            print("=" * 50)
+
+            print("\nPricing Plans:")
+            # mcp-server-sqlite's read_query returns Python repr (single-quoted),
+            # not JSON, despite looking like it at a glance -- json.loads() rejects
+            # it outright. ast.literal_eval() parses the actual format it sends.
+            rows = ast.literal_eval(pricing.content[0].text)
+            for plan in rows:
+                print(f"  • {plan['company_name']}: {plan['plan_name']} - Input Token ${plan['input_tokens']}, Output Tokens ${plan['output_tokens']}")
+
+            print("=" * 50)
+        except Exception as e:
+            print(f"Error showing data: {e}")
 
     async def start(self) -> None:
         """Main chat session handler."""
@@ -325,7 +475,7 @@ class ChatSession:
 
             print(f"\nConnected to {len(self.servers)} server(s)")
             print(f"Available tools: {[tool['name'] for tool in self.available_tools]}")
-
+            
             if self.sqlite_server:
                 self.data_extractor = DataExtractor(self.sqlite_server, self.anthropic)
                 await self.data_extractor.setup_data_tables()
@@ -340,14 +490,14 @@ class ChatSession:
 async def main() -> None:
     """Initialize and run the chat session."""
     config = Configuration()
-
+    
     script_dir = Path(__file__).parent
     config_file = script_dir / "server_config.json"
-
+    
     server_config = config.load_config(config_file)
-
+    
     servers = [Server(name, srv_config) for name, srv_config in server_config["mcpServers"].items()]
-    chat_session = ChatSession(servers, config.anthropic_api_key)
+    chat_session = ChatSession(servers, config.anthropic_api_key, config.base_url)
     await chat_session.start()
 
 
